@@ -1,0 +1,1 @@
+Fully deployed project can be seen [here](https://fccuemedicalstore.000webhostapp.com/).
